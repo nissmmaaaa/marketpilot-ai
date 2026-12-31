@@ -9,7 +9,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("🚀 MarketPilot AI")
+st.title(" MarketPilot AI")
 st.subheader("Your AI-powered marketing campaign assistant")
 
 st.write(
